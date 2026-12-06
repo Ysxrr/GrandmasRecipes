@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration of a bowl of chicken noodle soup with steam rising">
+  <rect width="600" height="400" fill="#dfeee6"/>
+  <rect y="310" width="600" height="90" fill="#c3dccf"/>
+  <g fill="none" stroke="#7aa391" stroke-width="6" stroke-linecap="round" opacity=".8">
+    <path d="M240 130 q-20 -30 0 -55 q20 -25 0 -50"/>
+    <path d="M300 120 q-20 -30 0 -55 q20 -25 0 -50"/>
+    <path d="M360 130 q-20 -30 0 -55 q20 -25 0 -50"/>
+  </g>
+  <ellipse cx="300" cy="335" rx="200" ry="18" fill="#9fc2b0" opacity=".6"/>
+  <path d="M110 190 h380 a190 150 0 0 1 -380 0z" fill="#fbfaf5"/>
+  <path d="M135 245 q165 40 330 0 q-4 22 -22 40 q-143 38 -286 0 q-18 -18 -22 -40z" fill="#2f5d50" opacity=".18"/>
+  <ellipse cx="300" cy="190" rx="190" ry="40" fill="#fbfaf5"/>
+  <ellipse cx="300" cy="190" rx="170" ry="32" fill="#e6b44e"/>
+  <g fill="none" stroke="#f6e3a8" stroke-width="8" stroke-linecap="round">
+    <path d="M200 190 q18 -14 36 0 t36 0"/><path d="M290 178 q18 -14 36 0 t36 0"/><path d="M230 204 q18 -12 36 0 t36 0"/><path d="M330 200 q14 -12 30 0"/>
+  </g>
+  <g fill="#e2742d"><circle cx="190" cy="186" r="9"/><circle cx="255" cy="172" r="8"/><circle cx="385" cy="190" r="9"/><circle cx="340" cy="208" r="7"/></g>
+  <g fill="#f7f3e6"><rect x="262" y="196" width="22" height="14" rx="4"/><rect x="368" y="172" width="20" height="13" rx="4" transform="rotate(14 378 178)"/></g>
+  <g fill="#4f8f5e"><circle cx="230" cy="200" r="3"/><circle cx="310" cy="188" r="3"/><circle cx="360" cy="196" r="3"/><circle cx="276" cy="182" r="3"/></g>
+  <path d="M470 150 l90 -40" stroke="#b8b8b0" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="455" cy="157" rx="22" ry="12" fill="#d0d0c8" transform="rotate(-24 455 157)"/>
+</svg>
